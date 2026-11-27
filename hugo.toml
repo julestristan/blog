@@ -23,7 +23,12 @@ enableGitInfo = false
 
   [params.homeInfoParams]
     Title = "Tristan Jules"
-    Content = "Actuellement alternant et intéressé par **Data Engineer & DevOps** ⚙️ J'apprends en construisant : mon propre VPS, Docker, la CI/CD, le cloud et la donnée. Ici, je partage mes notes, mes galères et ce qui a fini par marcher."
+    Content = "Actuellement alternant et intéressé par **Data Engineer & DevOps** ⚙️ J'apprends en construisant : mon homelab, Docker, la CI/CD, Kubernetes (objectif **CKA**) et la donnée. Ici, je partage mes notes, mes galères et ce qui a fini par marcher."
+    Stack = ["Linux", "Docker", "Traefik", "GitHub Actions", "Kubernetes", "Helm", "ArgoCD"]
+    Buttons = [
+      { name = "Voir mes projets", url = "/projets/" },
+      { name = "Mon homelab", url = "/homelab/" },
+    ]
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/julestristan"
