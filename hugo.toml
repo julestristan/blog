@@ -43,6 +43,18 @@ enableGitInfo = false
   weight = 10
 
 [[menu.main]]
+  identifier = "projets"
+  name = "Projets"
+  url = "/projets/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "homelab"
+  name = "Homelab"
+  url = "/homelab/"
+  weight = 30
+
+[[menu.main]]
   identifier = "about"
   name = "À propos"
   url = "/about/"
