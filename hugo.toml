@@ -12,7 +12,7 @@ enableGitInfo = false
   disableXML = true
 
 [params]
-  defaultTheme = "light"
+  defaultTheme = "auto"
   ShowPostNavLinks = true
   ShowWordCount = false
   ShowReadingTime = true
