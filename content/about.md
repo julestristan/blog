@@ -5,15 +5,18 @@ hidemeta: true
 comments: false
 ---
 
-Je suis en alternance jusqu'en novembre 2027 et je vise un poste de **Data Engineer**.
+Je suis en alternance jusqu'en novembre 2027 et je m'oriente vers
+**Data Engineer & DevOps**. Objectif en cours : la certification
+**CKA** (Certified Kubernetes Administrator).
 
-Ce site tourne sur mon propre VPS : Docker Compose, Traefik en reverse-proxy avec
-TLS automatique, et ce site statique construit avec Hugo puis déployé en CI/CD via
-GitHub Actions (build d'image → registre GHCR → déploiement SSH).
+Ce site est auto-hébergé sur mon homelab. Il est construit avec Hugo dans une
+image Docker multi-stage, servi par nginx en 3 réplicas derrière Traefik (TLS
+automatique), et une CI GitHub Actions vérifie chaque build puis publie
+l'image sur GHCR. Les détails sont sur la page [Homelab](/homelab/).
 
-Compétences que je développe ici : Linux, hardening SSH, Docker, reverse-proxy,
-CI/CD, et à terme IaC (Terraform / Ansible), observabilité (Prometheus / Grafana)
-et Kubernetes (k3s).
+Compétences que je développe ici : Linux, durcissement SSH, Docker,
+reverse-proxy, CI/CD, et ensuite Kubernetes (k3s), Helm, GitOps (ArgoCD), IaC
+(Terraform / Ansible) et observabilité (Prometheus / Grafana).
 
 - GitHub : [julestristan](https://github.com/julestristan)
 - Mail : tristanjules7@gmail.com
